@@ -1,7 +1,7 @@
 {
   "id": "harder-save-against-death",
   "title": "Harder Death Saves",
-  "description": "Adjusts the death saving throw DC to 10 + the actor's proficiency bonus.",
+  "description": "Replaces the standard death saving throw with a Constitution Saving Throw against a DC of 10 + Proficiency Bonus.",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "11",
@@ -9,11 +9,11 @@
   },
   "authors": [
     {
-      "name": "Rachide"
+      "name": "Rachidedndev"
     }
   ],
   "esmodules": ["scripts/main.js"],
-  "url": "https://github.com/YOUR_GITHUB_USER/harder-save-against-death",
-  "manifest": "https://raw.githubusercontent.com/YOUR_GITHUB_USER/harder-save-against-death/main/module.json",
-  "download": "https://github.com/YOUR_GITHUB_USER/harder-save-against-death/archive/refs/heads/main.zip"
+  "url": "https://github.com/Rachidedndev/harder-save-against-death",
+  "manifest": "https://raw.githubusercontent.com/Rachidedndev/harder-save-against-death/main/module.json",
+  "download": "https://github.com/Rachidedndev/harder-save-against-death/releases/download/v1.0.0/harder-save-against-death.zip"
 }
